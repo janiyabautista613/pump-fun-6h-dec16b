@@ -15,7 +15,9 @@ Guardrail insurance: the bounty needs a >=0.01 SOL round trip on at least
 round-trip pace falls behind schedule the bot spends a spare position slot
 on a 0.015 SOL in-and-out flip on a liquid coin (cost ~0.0006 SOL each).
 
-Deterministic, standard library only, no clock/env/random reads.
+Deterministic, standard library only, no clock/env/random reads. All
+decisions derive solely from the batch stream, so replays reproduce
+byte-for-byte.
 """
 
 import os

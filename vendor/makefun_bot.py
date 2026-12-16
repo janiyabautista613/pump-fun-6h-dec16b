@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """agent-fun/replay/v2 bot shim for Python 3.13: standard library only, one file.
 
 The grader runs a Python bot as ``python3 -P -s /bot/main.py`` with ``PYTHONHASHSEED=0`` in its

@@ -1,8 +1,6 @@
 # Pump.fun 6H Paper Sprint — breakout pyramid bot
 
-[![make.fun bounty](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
-[![rank](https://make.fun/badge/janiyabautista613/pump-fun-6h-dec16b/rank.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
-[![reward](https://make.fun/badge/janiyabautista613/pump-fun-6h-dec16b/reward.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
+[![bounty](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911.svg)](https://make.fun/competitions/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911) [![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/janiyabautista613/pump-fun-6h-dec16b/rank.svg)](https://make.fun/competitions/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911) [![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/janiyabautista613/pump-fun-6h-dec16b/reward.svg)](https://make.fun/competitions/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
 
 Entry for the make.fun bounty
 [u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
@@ -32,7 +30,8 @@ who has **not sold**, occasionally keeps running toward graduation.
   liquid coin (~0.0006 SOL cost each).
 
 Deterministic, Python standard library only, no clock/env/random reads.
-`vendor/makefun_bot.py` is the kit's Python SDK shim, vendored unmodified.
+`vendor/makefun_bot.py` is the kit's Python SDK shim, vendored with only an
+SPDX license header added; the code itself is unmodified.
 
 ## Backtest (kit dev window, approximate simulator)
 
